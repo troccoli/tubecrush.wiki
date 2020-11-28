@@ -22,7 +22,7 @@
 # Media
 
 * Spatie package
-* Look for free media management UI
+* Look for free media management UI (may come with package)
 
 # Pages
 
@@ -103,6 +103,10 @@
   * Tags: id, slug, name, created_at, updated_at, deleted_at
     * index: id (PK), slug (unique)
   * TagsPosts: tag_id, post_id, created_at, updated_at, delete_at
-
+* Pages
+  * add tags to single post page
+  * add tags to post on homepage
+* CMS
+  * modify Post CRUD to allow adding/removing tags (not mandatory)
 
 
