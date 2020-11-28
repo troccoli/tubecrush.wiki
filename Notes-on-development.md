@@ -8,10 +8,10 @@
 
 # Roles and permission
 
-* Spatie package
+* Spatie package - Laratrust
 * Two roles: Super Admin and Editor
 * Create seeder to add test users, with and withut roles
-* Build UI to manage user's role (only for Super Admin)
+* Build UI to manage user's role (only for Super Admin) (Laratrust comes with it)
 
 # Users
 
