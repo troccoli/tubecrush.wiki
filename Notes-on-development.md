@@ -2,17 +2,22 @@
 
 * Laravel Jetstream (Laravel 8, Livewire and TailwindCss)
 * preset authentication
-
-# Users
-
-* Disable registration
-* Allow registration for Super Admin only
+* publish all livewire and/or tailwind assets (we're going to use them)
+* set up baic phpunit and dusk test
+* set up github actions
 
 # Roles and permission
 
 * Spatie package
 * Two roles: Super Admin and Editor
+* Create seeder to add test users, with and withut roles
 * Build UI to manage user's role (only for Super Admin)
+
+# Users
+
+* Disable registration
+* Allow registration for Super Admin only
+* Role cannot be empty.
 
 # Media
 
