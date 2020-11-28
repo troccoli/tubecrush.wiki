@@ -19,6 +19,12 @@
 * Allow registration for Super Admin only
 * Role cannot be empty.
 
+# Fonts
+
+* Roboto as default
+* Actor
+* Monserrat
+
 # Media
 
 * Spatie package
@@ -37,6 +43,7 @@
     * index: id (PK), author_id, status, created_at
     * possible status: draft, published, unpublished
 * Pages
+  * fonts: Actor for title, Monserrat for body
   * single post page (only if status is published)
   * homepage with paginated posts (in descending publishing date order, i.e. the latest first published on top) (only for published posts)
 * CMS
@@ -76,6 +83,7 @@
       * index: id (PK), author_email, post_id, status, created_at
       * possible status: in moderation, published, banned
   * Pages
+    * font: Monserrat
     * add list of published comments in single post page
     * add form to the single post page
       * display: text, email
