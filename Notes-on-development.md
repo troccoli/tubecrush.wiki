@@ -1,4 +1,4 @@
-# Installation
+# Installation [[Issue](troccoli/tubecrush/issue/1)] [[PR](troccoli/tubecrush/pull/2)]
 
 * Laravel Jetstream (Laravel 8, Livewire and TailwindCss)
 * preset authentication
@@ -6,7 +6,7 @@
 * set up baic phpunit and dusk test
 * set up github actions
 
-# Roles and permission
+# Roles and permission [[Issue](troccoli/tubecrush/issue/3)] [[PR](troccoli/tubecrush/pull/4)]
 
 * Spatie package - Laratrust
 * Two roles: Super Admin and Editor
