@@ -1,4 +1,4 @@
-# Installation [[Issue](../../issue/1)] [[PR](../../pull/2)]
+# Installation [[Issue](../tubecrush/issue/1)] [[PR](../../tubecrush/pull/2)]
 
 * Laravel Jetstream (Laravel 8, Livewire and TailwindCss)
 * preset authentication
