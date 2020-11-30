@@ -13,24 +13,24 @@
 * Create seeder to add test users, with and withut roles
 * Build UI to manage user's role (only for Super Admin) (Laratrust comes with it)
 
-# Users
+# Users [[Issue](/troccoli/tubecrush/issues/6)] [[PR]()]
 
 * Disable registration
 * Allow registration for Super Admin only
 * Role cannot be empty.
 
-# Fonts
+# Fonts [[Issue](/troccoli/tubecrush/issues/7)] [[PR]()]
 
 * Roboto as default
 * Actor
 * Monserrat
 
-# Media
+# Media [[Issue](/troccoli/tubecrush/issues/8)] [[PR]()]
 
 * Spatie package
 * Look for free media management UI (may come with package)
 
-# Pages
+# Pages [[Issue](/troccoli/tubecrush/issues/9)] [[PR]()]
 
 * build a customised 404 page (Not Found)
 * build a customised 403 page (Not Authorised)
