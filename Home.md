@@ -4,4 +4,4 @@ Table of content
 
 [Configurations](Configurations)
 
-[Requirements for MVP](Requirements for MVP)
+[Requirements for MVP](Requirements%20for%20MVP)
