@@ -1,3 +1,5 @@
 Welcome to the tubecrush wiki!
 
-[[Notes on development]]
+Table of content
+
+[Home](Home)
