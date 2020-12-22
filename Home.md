@@ -2,4 +2,4 @@ Welcome to the tubecrush wiki!
 
 Table of content
 
-[Home](Home)
+[https://github.com/troccoli/tubecrush/wiki/Configurations]
