@@ -13,7 +13,7 @@
 * Create seeder to add test users, with and withut roles
 * Build UI to manage user's role (only for Super Admin) (Laratrust comes with it)
 
-# Users [[Issue](/troccoli/tubecrush/issues/6)] [[PR]()]
+# Users [[Issue](/troccoli/tubecrush/issues/6)] [[PR](/troccoli/tubecrush/pull/21)]
 
 * Disable registration
 * Allow registration for Super Admin only
